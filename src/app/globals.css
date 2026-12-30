@@ -361,3 +361,91 @@ body::before{display:none}
     min-height: 330px;
   }
 }
+
+
+/* Immersive motion system beyond the hero */
+body::before, body::after {
+  content: "";
+  position: fixed;
+  inset: -18%;
+  pointer-events: none;
+  z-index: 0;
+}
+body::before {
+  display: block;
+  opacity: .48;
+  background:
+    radial-gradient(ellipse at 18% 24%, rgba(60,67,245,.12), transparent 30%),
+    radial-gradient(ellipse at 82% 62%, rgba(255,90,54,.09), transparent 28%),
+    radial-gradient(ellipse at 55% 90%, rgba(89,112,220,.1), transparent 34%);
+  background-size: 150% 150%;
+  animation: ambientDrift 24s ease-in-out infinite alternate;
+}
+body::after {
+  opacity: .16;
+  background-image: radial-gradient(rgba(60,67,245,.75) .7px, transparent .9px);
+  background-size: 46px 46px;
+  mask-image: linear-gradient(to bottom, transparent, black 18%, black 78%, transparent);
+  animation: starDrift 55s linear infinite;
+}
+main, .site-nav, .footer { position: relative; z-index: 1; }
+.site-nav { z-index: 20; }
+@keyframes ambientDrift {
+  0% { transform: translate3d(-2%, -1%, 0) rotate(0deg) scale(1); }
+  50% { transform: translate3d(2%, 1.5%, 0) rotate(3deg) scale(1.06); }
+  100% { transform: translate3d(-1%, 2%, 0) rotate(-2deg) scale(1.02); }
+}
+@keyframes starDrift {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-46px, 46px, 0); }
+}
+.section-wrap { isolation: isolate; }
+.project-card {
+  transform-style: preserve-3d;
+  transition: transform .55s cubic-bezier(.2,.75,.25,1);
+}
+.project-card:hover { transform: translateY(-8px); }
+.project-visual { transition: box-shadow .55s ease, transform .7s cubic-bezier(.2,.75,.25,1); }
+.project-card:hover .project-visual {
+  transform: perspective(1100px) rotateX(1.2deg) rotateY(-1.2deg);
+  box-shadow: 0 24px 55px rgba(35,31,85,.12);
+}
+.process-card, .skill-row {
+  transition: transform .45s cubic-bezier(.2,.75,.25,1), background .35s ease;
+}
+.process-card:hover, .skill-row:hover { transform: translateY(-5px); }
+.contact-section { overflow: hidden; }
+.contact-section::after {
+  content: "";
+  position: absolute;
+  width: min(58vw, 760px);
+  aspect-ratio: 1;
+  right: -20%;
+  bottom: -48%;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(60,67,245,.13), rgba(255,90,54,.055) 42%, transparent 70%);
+  animation: contactGlow 12s ease-in-out infinite alternate;
+}
+@keyframes contactGlow {
+  from { transform: translate3d(0, 0, 0) scale(.92); opacity: .55; }
+  to { transform: translate3d(-7%, -8%, 0) scale(1.12); opacity: 1; }
+}
+:root[data-theme="dark"] body::before {
+  background:
+    radial-gradient(ellipse at 18% 24%, rgba(130,105,255,.2), transparent 32%),
+    radial-gradient(ellipse at 82% 62%, rgba(30,190,220,.12), transparent 28%),
+    radial-gradient(ellipse at 55% 90%, rgba(236,70,170,.12), transparent 34%);
+}
+:root[data-theme="dark"] body::after {
+  opacity: .24;
+  background-image: radial-gradient(rgba(210,200,255,.8) .7px, transparent .9px);
+}
+:root[data-theme="dark"] .project-card:hover .project-visual {
+  box-shadow: 0 24px 65px rgba(100,80,220,.2);
+}
+@media (prefers-reduced-motion: reduce) {
+  body::before, body::after, .contact-section::after { animation: none !important; }
+  .project-card, .project-visual, .process-card, .skill-row { transition: none !important; }
+}
