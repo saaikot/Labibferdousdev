@@ -36,11 +36,12 @@ function ParticleImage({ active }) {
         if (alpha < 0.12 || brightness < 0.035) continue;
 
         target.push((x - sampleWidth / 2) * scale, (sampleHeight / 2 - y) * scale, (Math.random() - 0.5) * 0.08);
-        const tint = (x / sampleWidth) * 0.22;
+        const tint = x / sampleWidth;
+        const tone = 0.08 + brightness * 0.2;
         colors.push(
-          Math.min(1, (pixels[index] / 255) * 0.78 + 0.16 + tint),
-          Math.min(1, (pixels[index + 1] / 255) * 0.76 + 0.08),
-          Math.min(1, (pixels[index + 2] / 255) * 0.8 + 0.2)
+          Math.min(0.52, tone + tint * 0.12),
+          Math.min(0.42, tone * 0.9 + 0.035),
+          Math.min(0.72, 0.2 + brightness * 0.34 + tint * 0.08)
         );
         spread.push((Math.random() - 0.5) * 5.5, (Math.random() - 0.5) * 4.5, (Math.random() - 0.5) * 3.5);
       }
@@ -71,7 +72,7 @@ function ParticleImage({ active }) {
 
   return (
     <points ref={pointsRef} geometry={particleData.geometry}>
-      <pointsMaterial vertexColors size={0.022} sizeAttenuation transparent opacity={0.92} depthWrite={false} blending={THREE.AdditiveBlending}/>
+      <pointsMaterial vertexColors size={0.032} sizeAttenuation transparent opacity={1} depthWrite={false} blending={THREE.NormalBlending}/>
     </points>
   );
 }
