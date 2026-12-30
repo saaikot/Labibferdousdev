@@ -2,7 +2,8 @@
 
 import { Suspense, useMemo, useRef } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
-import { useInView, useTexture } from "@react-three/drei";
+import { useTexture } from "@react-three/drei";
+import { useInView } from "framer-motion";
 import * as THREE from "three";
 
 function ParticleImage({ active }) {
