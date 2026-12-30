@@ -1,4 +1,4 @@
- "use client";
+"use client";
 
 import { Suspense } from "react";
 import { Canvas } from "@react-three/fiber";
@@ -11,7 +11,7 @@ export default function Hero() {
   return (
     <section className="hero" id="top">
       <div className="hero-topline">
-        <span className="mono"><i className="status-dot"/> INDEPENDENT DEVELOPER</span>
+        <span className="mono"><i className="status-dot"/> CREATIVE DEVELOPER</span>
         <span className="mono">DHAKA, BANGLADESH · {new Date().getFullYear()}</span>
       </div>
       <div className="hero-canvas" aria-hidden="true">
@@ -20,17 +20,17 @@ export default function Hero() {
         </Canvas>
       </div>
       <div className="hero-content">
-        <motion.p className="eyebrow" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: .25 }}>CREATIVE DEVELOPMENT / 001</motion.p>
+        <motion.p className="eyebrow" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: .25 }}>WELCOME TO MY LITTLE MULTIVERSE / 001</motion.p>
         <motion.h1 initial={{ opacity: 0, y: 35 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: .35, duration: .9, ease: [.22, 1, .36, 1] }}>
-          DIGITAL<br/><span>EXPERIENCES.</span>
+          LABIB<br/><span>FERDOUS.</span>
         </motion.h1>
         <motion.div className="hero-bottom" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: .8 }}>
-          <p>Building thoughtful interfaces<br/>with code, curiosity and craft.</p>
-          <a className="round-link" href="#work" aria-label="Explore selected work"><ArrowDown size={20}/></a>
-          <a className="hero-work-link" href="#work">EXPLORE SELECTED WORK <ArrowUpRight size={15}/></a>
+          <p>Design-minded developer creating<br/>digital experiences beyond ordinary.</p>
+          <a className="round-link" href="#about" aria-label="Explore about section"><ArrowDown size={20}/></a>
+          <a className="hero-work-link" href="#work">EXPLORE MY UNIVERSE <ArrowUpRight size={15}/></a>
         </motion.div>
       </div>
-      <div className="hero-index mono"><span>01 — 05</span><span>MOVE YOUR CURSOR TO DISTURB THE FIELD</span></div>
+      <div className="hero-index mono"><span>01 — 05</span><span>MOVE YOUR CURSOR · SHAPE THE UNIVERSE</span></div>
     </section>
   );
 }
