@@ -12,6 +12,7 @@ export default function ScrollAtmosphere() {
   const rightRotate = useTransform(progress, [0, 1], [22, -28]);
   const glowOpacity = useTransform(progress, [0, .12, .5, .88, 1], [.34, .7, .42, .72, .38]);
   const scale = useTransform(progress, [0, .5, 1], [.88, 1.18, .94]);
+  const grainY = useTransform(progress, [0, 1], ["0vh", "-16vh"]);
 
   return (
     <>
@@ -20,7 +21,7 @@ export default function ScrollAtmosphere() {
         <motion.div className="scroll-orb scroll-orb-left" style={{ y: leftY, rotate: leftRotate, scale, opacity: glowOpacity }} />
         <motion.div className="scroll-orb scroll-orb-right" style={{ y: rightY, rotate: rightRotate, opacity: glowOpacity }} />
         <motion.div className="scroll-orb scroll-orb-center" style={{ y: centerY, scale }} />
-        <motion.div className="scroll-grain" style={{ y: useTransform(progress, [0, 1], ["0vh", "-16vh"]) }} />
+        <motion.div className="scroll-grain" style={{ y: grainY }} />
       </div>
     </>
   );
