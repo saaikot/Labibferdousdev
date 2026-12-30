@@ -16,11 +16,11 @@ export default function Home() {
       <Hero />
 
       <section className="intro section-wrap" id="about">
-        <SectionLabel number="01 /">THE HUMAN BEHIND THE CODE</SectionLabel>
+        <SectionLabel number="01 /">A LITTLE ABOUT ME</SectionLabel>
         <div className="intro-layout">
           <div className="intro-copy">
             <p className="eyebrow">DEVELOPER · CREATIVE THINKER · LIFELONG LEARNER</p>
-            <h2>Hey, I’m Labib.<br/>I build things for the <em>web.</em></h2>
+            <h2>I turn ideas<br/>into <em>digital things.</em></h2>
             <div className="intro-bottom">
               <p className="muted">I’m a developer who enjoys turning ideas into useful digital experiences. I care about thoughtful interfaces, clean code and the details that make a product feel alive. I’m always exploring new tools and finding better ways to build.</p>
               <a className="text-link" href="#contact">Let’s connect <ArrowUpRight size={16}/></a>
@@ -32,7 +32,7 @@ export default function Home() {
 
       <section className="work section-wrap" id="work">
         <div className="section-head">
-          <SectionLabel number="02 /">SELECTED WORK</SectionLabel>
+          <SectionLabel number="02 /">SELECTED PROJECTS</SectionLabel>
           <span className="tiny-note">A FEW THINGS I’VE BUILT</span>
         </div>
         <ProjectGrid projects={projects} />
@@ -40,7 +40,7 @@ export default function Home() {
 
       <section className="process-section section-wrap" id="process">
         <SectionLabel number="03 /">HOW I APPROACH IT</SectionLabel>
-        <h2 className="section-title">Curiosity into creation.<br/><span>Ideas into experiences.</span></h2>
+        <h2 className="section-title">Good thinking.<br/><span>Better execution.</span></h2>
         <div className="process-grid">
           {process.map((item) => (
             <article className="process-card" key={item.number}>
@@ -56,7 +56,7 @@ export default function Home() {
       <section className="skills-section section-wrap" id="skills">
         <SectionLabel number="04 /">MY CREATIVE TOOLKIT</SectionLabel>
         <div className="skills-layout">
-          <h2 className="section-title">Building blocks<br/><span>for big ideas.</span></h2>
+          <h2 className="section-title">Tools of<br/><span>the trade.</span></h2>
           <div className="skill-list">
             {skills.map((group) => (
               <div className="skill-row" key={group.label}>
@@ -71,7 +71,7 @@ export default function Home() {
       <section className="contact-section section-wrap" id="contact">
         <SectionLabel number="05 /">LET’S CREATE SOMETHING</SectionLabel>
         <p className="eyebrow">GOOD IDEAS START WITH A CONVERSATION</p>
-        <h2>What shall we<br/><em>make next?</em></h2>
+        <h2>Have a good<br/><em>idea in mind?</em></h2>
         <a className="contact-link" href={`mailto:${profile.email}`}>{profile.email}<MoveUpRight size={22}/></a>
         <div className="contact-meta">
           <span className="mono">OPEN TO INTERNSHIPS & COLLABORATION</span>
