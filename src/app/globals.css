@@ -245,3 +245,77 @@ body::before{display:none}
  .footer{padding:24px 6%}
 }
 @media(prefers-reduced-motion:reduce){.about-portrait canvas{display:none}}
+
+
+/* Accessible light / dark theme controls */
+.nav-actions{display:flex;align-items:center;gap:14px}
+.theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 12px;border:1px solid rgba(23,23,25,.28);background:transparent;color:#171719;cursor:pointer;font:500 9px var(--mono);letter-spacing:1px;transition:background .2s,color .2s,border-color .2s}
+.theme-toggle:hover{background:#171719;color:#eeeae1;border-color:#171719}
+.theme-toggle svg{flex:none}
+.menu-toggle{color:#171719}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#111116;--panel:#191920;--text:#f1efe9;--muted:#aaa7a0;--line:rgba(241,239,233,.17);
+}
+:root[data-theme="dark"] body{background:#111116;color:#f1efe9}
+:root[data-theme="dark"] .site-nav{background:rgba(17,17,22,.91);border-color:var(--line)}
+:root[data-theme="dark"] .brand{color:#f1efe9}
+:root[data-theme="dark"] .brand span{color:#ff7657}
+:root[data-theme="dark"] .desktop-nav a{color:#c4c0b8}
+:root[data-theme="dark"] .desktop-nav a:hover{color:#ff7657}
+:root[data-theme="dark"] .nav-cta{border-color:#77736d;color:#f1efe9}
+:root[data-theme="dark"] .nav-cta:hover{background:#f1efe9;color:#111116}
+:root[data-theme="dark"] .theme-toggle{border-color:rgba(241,239,233,.35);color:#f1efe9}
+:root[data-theme="dark"] .theme-toggle:hover{background:#f1efe9;color:#111116}
+:root[data-theme="dark"] .menu-toggle{color:#f1efe9}
+:root[data-theme="dark"] .section-label{color:#aaa69e}
+:root[data-theme="dark"] .section-label span:first-child,
+:root[data-theme="dark"] .process-card>.mono,
+:root[data-theme="dark"] .skill-row .mono{color:#8e91ff}
+:root[data-theme="dark"] .intro-copy h2,
+:root[data-theme="dark"] .section-title,
+:root[data-theme="dark"] .contact-section h2{color:#f1efe9}
+:root[data-theme="dark"] .intro-copy h2 em,
+:root[data-theme="dark"] .contact-section h2 em,
+:root[data-theme="dark"] .section-title span{color:#a6a2ff;background:none}
+:root[data-theme="dark"] .intro .eyebrow,
+:root[data-theme="dark"] .contact-section>.eyebrow{color:#aaa69e}
+:root[data-theme="dark"] .muted,
+:root[data-theme="dark"] .process-card p,
+:root[data-theme="dark"] .project-info p,
+:root[data-theme="dark"] .project-year{color:#aaa69e}
+:root[data-theme="dark"] .text-link{color:#c5c2ff;border-color:#8582ed}
+:root[data-theme="dark"] .tiny-note{color:#aaa69e}
+:root[data-theme="dark"] .project-visual,
+:root[data-theme="dark"] .project-featured .project-visual{background:#24242c}
+:root[data-theme="dark"] .visual-market{background:#273322}
+:root[data-theme="dark"] .visual-market .visual-mark{color:#d4e4c0}
+:root[data-theme="dark"] .visual-fit{background:#173744}
+:root[data-theme="dark"] .visual-fit .visual-mark{color:#b8e6ed}
+:root[data-theme="dark"] .visual-tecido{background:#492a37}
+:root[data-theme="dark"] .visual-tecido .visual-mark{color:#ffd0bd}
+:root[data-theme="dark"] .visual-code,
+:root[data-theme="dark"] .visual-caption{color:rgba(255,255,255,.68)}
+:root[data-theme="dark"] .project-info h3,
+:root[data-theme="dark"] .process-card h3{color:#f1efe9}
+:root[data-theme="dark"] .project-tags span{border-color:rgba(241,239,233,.25);color:#c8c4bb}
+:root[data-theme="dark"] .project-open{border-color:rgba(255,255,255,.55);background:rgba(17,17,22,.4);color:#f1efe9}
+:root[data-theme="dark"] .skill-row p{color:#d3d0c8}
+:root[data-theme="dark"] .contact-link{border-color:#aaa69e;color:#f1efe9}
+:root[data-theme="dark"] .contact-link svg{color:#ff7657}
+:root[data-theme="dark"] .contact-meta>.mono,
+:root[data-theme="dark"] .footer .mono,
+:root[data-theme="dark"] .back-top{color:#aaa69e}
+:root[data-theme="dark"] .socials a{color:#c4c0b8}
+:root[data-theme="dark"] .socials a:hover,
+:root[data-theme="dark"] .back-top:hover{color:#ff7657}
+:root[data-theme="dark"] .mobile-menu{background:#191920;border-color:var(--line)}
+:root[data-theme="dark"] .mobile-menu a{color:#f1efe9;border-color:var(--line)}
+:root[data-theme="dark"] .about-portrait canvas{filter:brightness(2.35) saturate(1.35) contrast(1.12)}
+:root:not([data-theme="dark"]) .about-portrait canvas{filter:contrast(1.2) saturate(1.18)}
+@media(max-width:760px){
+  .nav-actions{margin-left:auto;gap:8px}
+  .theme-toggle{min-height:36px;padding:0 9px}
+  .theme-toggle span{display:none}
+  .menu-toggle{display:block;background:none;border:0;padding:8px}
+}
