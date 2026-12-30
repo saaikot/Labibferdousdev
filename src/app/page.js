@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import AboutPortrait from "@/components/AboutPortrait";
 import ProjectGrid from "@/components/ProjectGrid";
 import ScrollReveal from "@/components/ScrollReveal";
+import ScrollAtmosphere from "@/components/ScrollAtmosphere";
 import { ArrowUpRight, Github, Linkedin, Mail, MoveUpRight } from "lucide-react";
 import { profile, projects, process, skills } from "@/data/site";
 
@@ -13,6 +14,7 @@ function SectionLabel({ number, children }) {
 export default function Home() {
   return (
     <main>
+      <ScrollAtmosphere />
       <SiteNav />
       <Hero />
 
