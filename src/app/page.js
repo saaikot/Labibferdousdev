@@ -2,6 +2,7 @@ import SiteNav from "@/components/SiteNav";
 import Hero from "@/components/Hero";
 import AboutPortrait from "@/components/AboutPortrait";
 import ProjectGrid from "@/components/ProjectGrid";
+import ScrollReveal from "@/components/ScrollReveal";
 import { ArrowUpRight, Github, Linkedin, Mail, MoveUpRight } from "lucide-react";
 import { profile, projects, process, skills } from "@/data/site";
 
@@ -15,7 +16,7 @@ export default function Home() {
       <SiteNav />
       <Hero />
 
-      <section className="intro section-wrap" id="about">
+      <ScrollReveal><section className="intro section-wrap" id="about">
         <SectionLabel number="01 /">A LITTLE ABOUT ME</SectionLabel>
         <div className="intro-layout">
           <div className="intro-copy">
@@ -28,17 +29,17 @@ export default function Home() {
           </div>
           <AboutPortrait />
         </div>
-      </section>
+      </section></ScrollReveal>
 
-      <section className="work section-wrap" id="work">
+      <ScrollReveal><section className="work section-wrap" id="work">
         <div className="section-head">
           <SectionLabel number="02 /">SELECTED PROJECTS</SectionLabel>
           <span className="tiny-note">A FEW THINGS I’VE BUILT</span>
         </div>
         <ProjectGrid projects={projects} />
-      </section>
+      </section></ScrollReveal>
 
-      <section className="process-section section-wrap" id="process">
+      <ScrollReveal><section className="process-section section-wrap" id="process">
         <SectionLabel number="03 /">HOW I APPROACH IT</SectionLabel>
         <h2 className="section-title">Good thinking.<br/><span>Better execution.</span></h2>
         <div className="process-grid">
@@ -51,9 +52,9 @@ export default function Home() {
             </article>
           ))}
         </div>
-      </section>
+      </section></ScrollReveal>
 
-      <section className="skills-section section-wrap" id="skills">
+      <ScrollReveal><section className="skills-section section-wrap" id="skills">
         <SectionLabel number="04 /">MY CREATIVE TOOLKIT</SectionLabel>
         <div className="skills-layout">
           <h2 className="section-title">Tools of<br/><span>the trade.</span></h2>
@@ -66,9 +67,9 @@ export default function Home() {
             ))}
           </div>
         </div>
-      </section>
+      </section></ScrollReveal>
 
-      <section className="contact-section section-wrap" id="contact">
+      <ScrollReveal><section className="contact-section section-wrap" id="contact">
         <SectionLabel number="05 /">LET’S CREATE SOMETHING</SectionLabel>
         <p className="eyebrow">GOOD IDEAS START WITH A CONVERSATION</p>
         <h2>Have a good<br/><em>idea in mind?</em></h2>
@@ -81,7 +82,7 @@ export default function Home() {
             <a href={`mailto:${profile.email}`} aria-label="Email"><Mail size={18}/></a>
           </div>
         </div>
-      </section>
+      </section></ScrollReveal>
 
       <footer className="footer">
         <a className="brand" href="#top">MLF<span>®</span></a>
