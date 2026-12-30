@@ -17,6 +17,7 @@ export default function Home() {
       <ScrollAtmosphere />
       <SiteNav />
       <Hero />
+      <div className="statement-band" aria-label="Design and development statement"><span>DESIGN WITH INTENTION</span><i>✳</i><span>BUILD WITH PRECISION</span><i>✳</i><span>MAKE IT MATTER</span></div>
 
       <ScrollReveal><section className="intro section-wrap" id="about">
         <SectionLabel number="01 /">A LITTLE ABOUT ME</SectionLabel>
