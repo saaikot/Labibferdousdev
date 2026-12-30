@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap');
 
 :root{--bg:#050505;--panel:#0b0b0b;--text:#f2f1ed;--muted:#858585;--line:#242424;--red:#d43b42;--mono:"DM Mono",monospace;--sans:"Manrope",Arial,sans-serif}
 *{box-sizing:border-box}
@@ -136,7 +136,6 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;op
 
 
 /* Premium editorial art direction */
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap');
 :root{
   --bg:#eeeae1;--panel:#e4dfd4;--text:#171719;--muted:#68665f;--line:rgba(23,23,25,.18);
   --red:#ff5a36;--violet:#3c43f5;--cyan:#a9d8d2;--mono:"DM Mono",monospace;--sans:"Space Grotesk",Arial,sans-serif;
