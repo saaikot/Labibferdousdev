@@ -81,12 +81,9 @@ export default function AboutPortrait() {
   const visible = useInView(hostRef, { amount: 0.25 });
   return (
     <div className="about-portrait" ref={hostRef}>
-      <div className="portrait-orbit portrait-orbit-one"/>
-      <div className="portrait-orbit portrait-orbit-two"/>
       <Canvas dpr={[1, 1.5]} camera={{ position: [0, 0, 6.2], fov: 42 }} gl={{ alpha: true, antialias: false }}>
         <Suspense fallback={null}><ParticleImage active={visible}/></Suspense>
       </Canvas>
-      <span className="portrait-caption">A HUMAN, IN A UNIVERSE OF CODE</span>
     </div>
   );
 }
